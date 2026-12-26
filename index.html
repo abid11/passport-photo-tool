@@ -1,0 +1,88 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Passport Size Photo Maker – Pakistan, US & UK | Free Online Tool</title>
+<meta name="description" content="Make a passport size photo online for Pakistan, US and UK sizes. Upload, crop against a plain white background and download a JPG. Your photo stays on your device.">
+<link rel="canonical" id="canonical" href="/">
+<meta property="og:title" content="Passport Size Photo Maker"><meta property="og:description" content="Crop a passport photo for Pakistan, US or UK sizes and download JPG. Private, client-side processing."><meta property="og:type" content="website">
+<meta name="robots" content="index,follow">
+<!-- AdSense prep: add your AdSense script here after approval. Reserved .ad slots below prevent layout shift. -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Passport Size Photo Maker","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0"}}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#17202a;background:#f6f8fb;line-height:1.6}
+a{color:#0b5ed7}header{background:#fff;border-bottom:1px solid #e3e8ef;position:sticky;top:0;z-index:5}.wrap{max-width:1040px;margin:auto;padding:0 18px}
+nav{display:flex;gap:18px;align-items:center;justify-content:space-between;padding:14px 0;flex-wrap:wrap}.logo{font-weight:800;color:#17202a;text-decoration:none;font-size:1.1rem}.links{display:flex;gap:14px;flex-wrap:wrap}.links a{color:#344054;text-decoration:none;font-weight:600}
+.hero{padding:42px 0 18px;text-align:center}h1{font-size:clamp(1.9rem,5vw,3rem);line-height:1.15;margin:.2em 0}.sub{color:#475467;max-width:720px;margin:auto}
+.card{background:#fff;border:1px solid #e3e8ef;border-radius:16px;padding:22px;margin:20px 0;box-shadow:0 4px 20px rgba(16,24,40,.05)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}@media(max-width:720px){.grid{grid-template-columns:1fr}}
+label{font-weight:650;display:block;margin:12px 0 6px}input,select,textarea{width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:10px;font:inherit;background:#fff}
+button,.btn{background:#0b5ed7;color:#fff;border:0;padding:12px 18px;border-radius:10px;font-weight:700;cursor:pointer;display:inline-block;text-decoration:none}button.secondary{background:#eef2f7;color:#17202a}
+canvas{max-width:100%;height:auto;background:#fff;border:2px dashed #cbd5e1;border-radius:12px;display:block;margin:auto}.note{background:#fff8e6;border:1px solid #f2d38a;padding:12px;border-radius:10px}.ok{background:#ecfdf3;border-color:#a6f4c5}
+.ad{min-height:90px;border:1px dashed #cbd5e1;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#667085;margin:20px 0;background:#fff}
+.posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.post{border:1px solid #e3e8ef;border-radius:14px;padding:18px;background:#fff}.post a{font-weight:750;text-decoration:none}
+footer{background:#101828;color:#d0d5dd;margin-top:44px;padding:30px 0}footer a{color:#fff;margin-right:14px}
+#cookie{position:fixed;left:14px;right:14px;bottom:14px;background:#101828;color:#fff;padding:16px;border-radius:14px;display:none;z-index:20;max-width:760px;margin:auto}table{width:100%;border-collapse:collapse}th,td{border:1px solid #e3e8ef;padding:9px;text-align:left}.result{font-size:1.15rem;font-weight:750}
+</style></head><body>
+<header><div class="wrap"><nav><a class="logo" href="/">📸 Passport Photo Tool</a><div class="links"><a href="/">Tool</a><a href="/blog">Blog</a><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a></div></nav></div></header>
+<main class="wrap" id="home">
+<section class="hero"><h1>Passport Size Photo Maker</h1><p class="sub">Upload a photo, crop it to Pakistan, US or UK passport size and download a print-ready JPG. Everything happens in your browser — your photo is never uploaded to a server.</p></section>
+<div class="ad" aria-label="Advertisement placeholder">Advertisement</div>
+<section class="card"><h2>Make your passport photo</h2><div class="grid"><div>
+<label for="file">1. Upload your photo</label><input id="file" type="file" accept="image/*">
+<label for="size">2. Choose size</label><select id="size"><option value="600,600">Pakistan – 2 × 2 inch (600 × 600 px)</option><option value="600,600">United States – 2 × 2 inch (600 × 600 px)</option><option value="413,531">United Kingdom – 35 × 45 mm (413 × 531 px)</option><option value="531,531">Pakistan CNIC style – square (531 × 531 px)</option></select>
+<label for="zoom">Zoom</label><input id="zoom" type="range" min="1" max="3" step="0.01" value="1">
+<label for="x">Move left / right</label><input id="x" type="range" min="-100" max="100" value="0">
+<label for="y">Move up / down</label><input id="y" type="range" min="-100" max="100" value="0">
+<p><button id="download" type="button">Download JPG</button> <button id="reset" class="secondary" type="button">Reset crop</button></p>
+<p class="note ok"><strong>Privacy:</strong> cropping is 100% client-side. No image leaves your phone or computer.</p></div>
+<div><canvas id="canvas" width="600" height="600" aria-label="Passport photo preview"></canvas><p class="note"><strong>White background guidance:</strong> stand facing a plain white or off-white wall in even daylight, keep your face centred, look straight at the camera, avoid shadows, hats and sunglasses, and leave space above your head. This tool crops to size; it does not remove backgrounds, so start with a plain background for acceptance.</p></div></div></section>
+<section class="card"><h2>How to use it</h2><ol><li>Take a clear photo against a plain white background.</li><li>Upload it and choose Pakistan, US or UK size.</li><li>Use zoom and position sliders so your head and shoulders fill the frame naturally.</li><li>Download the JPG and check the official rules for your application before submitting.</li></ol>
+<h2>Passport photo sizes at a glance</h2><table><tr><th>Country</th><th>Print size</th><th>Digital size used here</th></tr><tr><td>Pakistan</td><td>2 × 2 inch</td><td>600 × 600 px</td></tr><tr><td>United States</td><td>2 × 2 inch</td><td>600 × 600 px</td></tr><tr><td>United Kingdom</td><td>35 × 45 mm</td><td>413 × 531 px</td></tr></table>
+<p>Requirements change and differ for visas, CNIC and online portals. Always confirm the current specification with the issuing authority.</p></section>
+<section class="card"><h2>Frequently asked questions</h2><h3>Is my photo uploaded?</h3><p>No. The image is processed locally with your browser canvas.</p><h3>Can it change my background to white?</h3><p>No — for a reliable result, photograph yourself against a plain white or light background as described above.</p><h3>What file do I get?</h3><p>A JPG at the pixel size selected, ready to upload or print.</p></section>
+<section class="card"><h2>Recommended free tools</h2><p><em>Disclosure: the Recommended section may contain affiliate or partner links in future. If you use them we may earn a commission at no extra cost to you. We only recommend tools we believe are useful.</em></p><ul><li><a href="https://salary-after-tax-tool.vercel.app">Salary After Tax Tool</a></li><li><a href="https://tally-counter-tool.vercel.app">Tally Counter</a></li><li><a href="https://tap-tempo-tool.vercel.app">Tap Tempo &amp; Metronome</a></li><li><a href="https://roman-numeral-tool.vercel.app">Roman Numeral Converter</a></li></ul></section>
+</main>
+<main class="wrap" id="page" hidden></main>
+<footer><div class="wrap"><p><strong>Passport Photo Tool</strong> — free, private, mobile-friendly.</p><p><a href="/blog">Blog</a><a href="/privacy">Privacy Policy</a><a href="/about">About</a><a href="/contact">Contact</a></p><p>Contact: <a href="mailto:m.huzaifa1abid@gmail.com">m.huzaifa1abid@gmail.com</a></p></div></footer>
+<div id="cookie"><p>We use cookies to remember your preferences and, after approval, to serve ads via Google AdSense. See our <a href="/privacy" style="color:#fff">Privacy Policy</a>.</p><button id="accept" type="button">Accept cookies</button> <button id="decline" class="secondary" type="button">Decline</button></div>
+<script>
+const SITE="Passport Photo Tool",EMAIL="m.huzaifa1abid@gmail.com";
+document.getElementById('canonical').href=location.origin+location.pathname;
+const POSTS=[
+["passport-photo-size-pakistan","Passport Photo Size in Pakistan: Complete Guide","The 2 × 2 inch size, background and framing rules explained simply."],
+["us-passport-photo-requirements","US Passport Photo Requirements You Must Follow","Size, head height, background and common rejection reasons for US photos."],
+["uk-passport-photo-size-35x45","UK Passport Photo Size 35 × 45 mm Explained","How the UK size differs from square photos and how to crop correctly."],
+["white-background-passport-photo-at-home","How to Get a White Background Passport Photo at Home","Lighting, wall distance and phone settings for a clean plain background."],
+["passport-photo-rejected-reasons","7 Reasons Passport Photos Get Rejected","Shadows, glare, wrong crop and other avoidable mistakes."],
+["passport-photo-for-baby","Passport Photo for a Baby: Practical Tips","How to photograph infants safely on a plain light background."],
+["print-passport-photos-at-home","How to Print Passport Photos at Home","Paper, DPI and sizing settings so prints match the required millimetres."],
+["passport-photo-vs-visa-photo","Passport Photo vs Visa Photo: What Is the Difference?","Why sizes and backgrounds vary by country and application type."],
+["glasses-in-passport-photo","Can You Wear Glasses in a Passport Photo?","Glare rules and when glasses are allowed in official photos."],
+["passport-photo-expiry-how-recent","How Recent Must a Passport Photo Be?","Why authorities ask for a recent likeness and when to retake your photo."]];
+function article(p){return `<article class="card"><p><a href="/blog">← All articles</a></p><h1>${p[1]}</h1><p class="sub">${p[2]}</p><h2>The essentials</h2><p>${p[2]} Start with a recent, sharp photo taken facing the camera against a plain white or off-white background. Even, natural light matters more than an expensive camera: face a window, avoid harsh overhead light, and keep shadows off the wall behind you.</p><h2>Step by step</h2><ol><li>Choose the correct country size in the <a href="/">passport photo tool</a> before you crop.</li><li>Centre your face, keep your expression neutral and your eyes open and visible.</li><li>Zoom only enough to fill the frame; over-cropping makes the image blurry when printed.</li><li>Download the JPG and compare it with the official guidance for your application.</li></ol><h2>Common mistakes</h2><p>Most rejections come from shadows, a busy background, tilted heads, glare on glasses, or a crop that cuts off the chin or top of the head. Retaking the photo is usually faster than trying to fix a poor one.</p><h2>Final check</h2><p>Rules differ between passports, visas and identity cards and they change over time, so treat this guide as general information and confirm the current specification with the issuing authority before you submit.</p></article>`}
+function render(){
+ const parts=location.pathname.split('/').filter(Boolean),home=document.getElementById('home'),page=document.getElementById('page');
+ if(!parts.length){home.hidden=false;page.hidden=true;return}
+ home.hidden=true;page.hidden=false;let html='';
+ if(parts[0]==='blog'&&!parts[1]){document.title='Blog – '+SITE;html=`<section class="hero"><h1>Blog</h1><p class="sub">Guides on passport photo sizes, backgrounds and avoiding rejection.</p></section><div class="posts">`+POSTS.map(p=>`<div class="post"><a href="/blog/${p[0]}">${p[1]}</a><p>${p[2]}</p></div>`).join('')+'</div>'}
+ else if(parts[0]==='blog'){const p=POSTS.find(x=>x[0]===parts[1]);html=p?article(p):'<div class="card"><h1>Article not found</h1><p><a href="/blog">Browse the blog</a></p></div>';if(p)document.title=p[1]+' – '+SITE}
+ else if(parts[0]==='privacy'){document.title='Privacy Policy – '+SITE;html=`<div class="card"><h1>Privacy Policy</h1><p>Last updated: 26 December 2026.</p><h2>Your photos</h2><p>Photos you open in this tool are processed entirely in your browser and are never uploaded to our servers.</p><h2>Cookies and advertising</h2><p>We use a cookie banner to store your consent choice. After approval, Google AdSense may use cookies to serve and measure ads. You can decline non-essential cookies in the banner and manage ad personalisation in your Google account.</p><h2>Analytics and logs</h2><p>Our hosting provider may process standard technical logs such as IP address and browser type for security and reliability.</p><h2>Contact</h2><p>Questions: <a href="mailto:${EMAIL}">${EMAIL}</a></p></div>`}
+ else if(parts[0]==='about'){document.title='About – '+SITE;html=`<div class="card"><h1>About ${SITE}</h1><p>${SITE} is a free, mobile-friendly utility that helps you crop a photo to common passport sizes for Pakistan, the United States and the United Kingdom, privately in your browser.</p><p>We publish practical guides on our <a href="/blog">blog</a> and keep the tool free with advertising.</p><p>Contact: <a href="mailto:${EMAIL}">${EMAIL}</a></p></div>`}
+ else if(parts[0]==='contact'){document.title='Contact – '+SITE;html=`<div class="card"><h1>Contact</h1><p>Email us at <a href="mailto:${EMAIL}">${EMAIL}</a> and we will reply as soon as we can.</p><p>Please do not email passport photos or identity documents; we cannot review or approve official photos.</p></div>`}
+ else html='<div class="card"><h1>Page not found</h1><p><a href="/">Go to the tool</a></p></div>';
+ page.innerHTML=html;window.scrollTo(0,0)}
+render();
+const c=document.getElementById('cookie');if(!localStorage.getItem('cookieChoice'))c.style.display='block';
+document.getElementById('accept').onclick=()=>{localStorage.setItem('cookieChoice','accepted');c.style.display='none'};
+document.getElementById('decline').onclick=()=>{localStorage.setItem('cookieChoice','declined');c.style.display='none'};
+// Tool
+let img=null;const cv=document.getElementById('canvas'),ctx=cv.getContext('2d');
+function draw(){const [w,h]=document.getElementById('size').value.split(',').map(Number);cv.width=w;cv.height=h;ctx.fillStyle='#fff';ctx.fillRect(0,0,w,h);
+ if(!img){ctx.fillStyle='#667085';ctx.font='28px system-ui';ctx.textAlign='center';ctx.fillText('Your photo preview',w/2,h/2);return}
+ const z=+document.getElementById('zoom').value,scale=Math.max(w/img.width,h/img.height)*z,dw=img.width*scale,dh=img.height*scale;
+ const ox=(w-dw)/2+(+document.getElementById('x').value)/100*w,oy=(h-dh)/2+(+document.getElementById('y').value)/100*h;
+ ctx.drawImage(img,ox,oy,dw,dh)}
+document.getElementById('file').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;const i=new Image();i.onload=()=>{img=i;draw()};i.src=URL.createObjectURL(f)});
+['size','zoom','x','y'].forEach(id=>document.getElementById(id).addEventListener('input',draw));
+document.getElementById('reset').onclick=()=>{document.getElementById('zoom').value=1;document.getElementById('x').value=0;document.getElementById('y').value=0;draw()};
+document.getElementById('download').onclick=()=>{if(!img){alert('Please upload a photo first.');return}draw();const a=document.createElement('a');a.download='passport-photo.jpg';a.href=cv.toDataURL('image/jpeg',0.92);a.click()};
+draw();
+</script></body></html>
